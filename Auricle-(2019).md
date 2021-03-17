@@ -14,6 +14,10 @@ An HTC Vive is required to play.
 
 In this game I created the custom audio system as well as the combat physics.
 
+## Awards
+
+Finalist for the Innovation award in Gamefest 2020
+
 I was also in charge of level design.
 
 I used the custom audio system to assign audio materials to objects, allowing them to make different sounds when struck with a weapon.
