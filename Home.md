@@ -6,6 +6,8 @@ The password for any games that require it is:
 
 **Password:** DesignPortfolio72093
 
+You can find more games by me at: itch.io/jon-castro
+
 ## Contact Info
 
 **Email:** castr5@rpi.edu
