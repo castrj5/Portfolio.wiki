@@ -6,7 +6,7 @@ The password for any games that require it is:
 
 **Password:** DesignPortfolio72093
 
-You can find more games by me at: itch.io/jon-castro
+You can find more games by me at: [https://jon-castro.itch.io/](https://jon-castro.itch.io/)
 
 ## Contact Info
 
