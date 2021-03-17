@@ -19,4 +19,4 @@ Currently, no racing games effectively create inclusive behaviors enhancing team
 This game presents a system that allows players to focus on strategy as well as mechanical skill.
 While winning the race and having a good lap time is still important, combat and positioning have been given value to make teamwork more impactful.
 
-This game, while still a prototype, does convey the idea that racing games can include more mechanics and systems for multiplayer play
+This game, while still a prototype, does convey the idea that racing games can include more mechanics and systems for multiplayer play.
