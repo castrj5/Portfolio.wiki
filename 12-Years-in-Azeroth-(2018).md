@@ -2,7 +2,7 @@
 
 This project is still a work in progress.
 
-When finished it will be published as a permeant installation in Whitney Museum's online collection.
+When finished it will be published as a permeant installation in The Whitney Museum's online collection.
 
 This game features two main components: a command terminal, and a third person RPG. The RPG is procedurally generated, and can be controlled similarly to World of Warcraft. The terminal functions as the user interface of the game. Things like items, stats, dialogue, even loading the game is handled in the terminal.
 
