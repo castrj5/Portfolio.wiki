@@ -2,12 +2,14 @@
 https://jon-castro.itch.io/fca-racing
 
 ## Description
-
-This prototype was developed for Fiat Chrysler Automobiles in 2020.
-The purpose of the game was to potentially be a way for children 12+ to engage with the FCA brand.
-
-This was a solo project, so all aspects of production were run by me.
+This was a solo project.
 
 I lead mind mapping and user testing sessions and iterated on feedback to fine tune the results.
 
 This game was designed to be compatible for PC and Android phones.
+
+## Implementation Details
+
+This used the rigid body physics system in Unity
+Similar physics models can be found here: https://www.edy.es/dev/vehicle-physics/
+The model was adjusted to fit a more cartoonish physics style instead of a realistic style, while still having the car drive in a realistic way
