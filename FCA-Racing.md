@@ -11,5 +11,7 @@ This game was designed to be compatible for PC and Android phones.
 ## Implementation Details
 
 This used the rigid body physics system in Unity
+
 Similar physics models can be found here: https://www.edy.es/dev/vehicle-physics/
+
 The model was adjusted to fit a more cartoonish physics style instead of a realistic style, while still having the car drive in a realistic way
