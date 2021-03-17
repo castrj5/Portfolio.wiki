@@ -1,3 +1,5 @@
+![](https://img.itch.zone/aW1nLzU0NDY4NDkucG5n/original/NqhVPW.png)
+
 ## Link
 https://jon-castro.itch.io/fca-racing
 
