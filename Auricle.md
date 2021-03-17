@@ -1,3 +1,5 @@
+![](https://img.itch.zone/aW1nLzMzODE0NjMucG5n/347x500/BJGijz.png)
+
 ## Link
 
 https://tbd-game-studio.itch.io/auricle
