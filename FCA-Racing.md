@@ -1,5 +1,3 @@
-# FCA Racing
-
 ## Link
 https://jon-castro.itch.io/fca-racing
 
