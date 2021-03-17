@@ -5,3 +5,7 @@
 https://jon-castro.itch.io/realistic-car-physics
 
 ## Description
+
+This is a car physics simulation using Unity wheel colliders and rigid body physics.
+
+This model was meant to represent a realistic simulation of a car.
