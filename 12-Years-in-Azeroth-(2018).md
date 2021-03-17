@@ -12,4 +12,4 @@ I hooked the terminal into both the third person part of the game, as well as th
 
 Using this, the player can control the game, and open image files, sounds files, and various other important narrative clues.
 
-This clues are then used to solve puzzles throughout the game world. I also was responsible for designing and implementing these puzzles.
+These clues are then used to solve puzzles throughout the game world. I also was responsible for designing and implementing these puzzles.
