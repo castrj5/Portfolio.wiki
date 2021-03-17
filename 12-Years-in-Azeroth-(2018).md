@@ -6,7 +6,7 @@ This game features two main components: a command terminal, and a third person R
 
 ## My Role
 
-In this game I handled the design of the design and implementation of the user interface terminal. 
+In this game I handled the design of the game and implementation of the user interface terminal. 
 
 I hooked the terminal into both the third person part of the game, as well as the player's file system.
 
