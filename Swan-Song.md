@@ -1,3 +1,5 @@
+![](https://img.itch.zone/aW1hZ2UvNjMzMzk1LzMzODIzNTEucG5n/347x500/VgdX7l.png)
+
 ## Link
 
 https://tbd-game-studio.itch.io/swan-song
